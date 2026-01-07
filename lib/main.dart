@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
-import 'report_item.dart';
-import 'item_list.dart';
+import 'home_page.dart';    
+import 'history_page.dart';  
 
 void main() {
-  runApp(LostFoundApp());
+  runApp(MyWorkoutApp());
 }
 
-class LostFoundApp extends StatelessWidget {
+class MyWorkoutApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Lost & Found Campus',
+      title: 'MyWorkout Tracker',
       theme: ThemeData(primarySwatch: Colors.blue),
-      home: ReportItemPage(), 
+      home: HomePage(),
     );
   }
 }
